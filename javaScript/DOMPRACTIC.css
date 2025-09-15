@@ -1,0 +1,19 @@
+
+#circle{
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    border: 2px solid black;
+    
+}
+button{
+    padding: 10px 30px;
+    font-size: 20px;
+    margin:2%;
+}
+/* #b{
+    padding:10px 30px;
+    font-size:20px;
+    margin:6%;
+}  */
+  

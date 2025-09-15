@@ -1,0 +1,80 @@
+ /* h1{
+    background-color: darkslategray;
+    color: crimson;
+}
+.myclass{
+  background-color: rgb(208, 32, 123);
+  color: blue;    
+}
+
+#myid{
+    color: beige;
+    background-color: blue;
+    border: 1px solid white;
+    
+}
+#myid:hover{
+    background: local;
+    background-color: chartreuse;
+
+}
+
+body{
+    background-color: rgb(234, 146, 31);
+} */
+
+ /* .box{
+    text-align: center;
+    height: 60px;
+    width: 50px;
+    background-color: blue;
+    border: 2px solid black;
+    margin: 5px;
+
+}
+.box:hover{
+    background-color: brown;
+}  */
+
+/* #boxStyle{
+    height: 90px;
+    width: 90px;
+    background-color: chartreuse;
+    color: black;
+    text-align: center;
+    background-image: url(chitranjan.jpg);
+    background-size: cover;
+}
+#boxStyle:hover{
+background-color: aqua;
+}
+div{
+    background-color: aquamarine;
+    color: forestgreen;
+} */
+
+/* #box{
+    height: 80px;
+    width: 80px;
+    background-color: aqua;
+    color: black;
+    border: 2px solid white;
+    
+} */
+
+/* #it{
+    width: 90px;
+    height: 250px;
+    background-color: chartreuse;
+    color: blue;
+    border: 2px solid black;
+    text-align: center;
+}  */
+
+.paraclass{
+    color: rgb(239, 74, 19);
+    
+}
+.newclass{
+    background-color: rgb(54, 223, 25);
+}

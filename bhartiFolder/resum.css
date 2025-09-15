@@ -1,0 +1,21 @@
+
+body{
+    margin: 20px;
+    
+}
+#res{
+    text-align: center;
+    color:black;
+    background-color: rgb(235, 128, 128);
+}
+#email{
+    color: blue;
+}
+#sing{
+text-align: end;
+}
+table{
+    text-align: center;
+    border-collapse: collapse;
+    width: 55%;
+}

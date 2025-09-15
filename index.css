@@ -1,0 +1,22 @@
+div{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 1px solid black;
+    display: inline-block;
+}
+#BOX2{
+    position: relative;
+    top: 10px;
+
+    background-image: none;
+}
+*{
+    background-image: url(img10.jpeg);
+}
+body{
+    color: white;
+}
+h1{
+    text-align: center;
+}

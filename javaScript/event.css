@@ -1,0 +1,15 @@
+/* div{
+    height: 80px;
+    width: 80px;
+    background-color: blue;
+    border: 2px solid black;
+} */
+
+.dark{
+  background-color: black;
+  color: white;
+}
+.light{
+background-color: white;
+color: black;
+}

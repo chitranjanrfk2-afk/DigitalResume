@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="Form.css">
+</head>
+<body>
+    
+    <form >
+        <h2>Regitration</h2>
+        <div>
+            <label >Canidate's Name</label><br>
+            <input type="text" placeholder=" name">
+            <br>
+            <label >Email Id</label><br>
+            <input type="text" placeholder="@gmail.com"><br>
+            <label >Mobile Number</label><br>
+            <input type="text" placeholder="Contact"><br>
+
+        </div>
+
+        <div>
+            <label >Cource</label><br>
+            <select name="cource" id="">
+                <option >math</option>
+                <option >physics</option>
+                <option >Chemistery</option>
+            </select>
+        </div>
+        <div >
+            <label >Gender</label>
+            <div class="form-inline">
+              <label>  <input type="radio" name="gender" value="male">male </label>
+              <label >
+                <input type="radio" name="gender" value="female">female
+              </label>
+            </div>
+        </div>
+        <div>
+            <label >Category</label>
+            <div class="form-inline">
+                <label >
+                    <input type="checkbox" name="category" value="genral">Genaral
+                </label>
+                <label >
+                    <input type="checkbox" name="category" value="obc">OBC
+                </label>
+                <label >
+                    <input type="checkbox" name="category" value="sc">SC
+                </label>
+                <label >
+                    <input type="checkbox" name="category" value="st">ST
+                </label>
+                <!--<label >
+                    <input type="checkbox" name="category" value="other">Other
+                </label>  -->
+            </div>
+        </div>
+        <div id="sub">
+            <input type="submit" name="sub" value="register">
+        </div>
+        
+
+    </form>
+</body>
+</html>

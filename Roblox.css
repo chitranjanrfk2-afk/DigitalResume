@@ -1,0 +1,118 @@
+*{
+    background-color: black;
+    background-image: url(img10.jpeg);
+}
+h1{
+    color: rgb(250, 244, 244);
+}
+p{
+    text-align: left;
+    color:white;
+    
+}
+.aclass{
+    color: blue;
+}
+.my_class{
+    color: rgb(220, 219, 217);
+    p{
+        color:rgb(220, 219, 217) ;
+        text-transform: capitalize;
+    }
+}
+    .but_class{
+        button{
+            line-height: 2px;
+            text-align:center;
+            background-color: chartreuse;
+        }
+        font-size: 35px;
+    }
+    footer{
+     background-color: aqua;
+    }
+    header{
+        background-color:rgb(81, 92, 92)
+    }
+    button{
+        line: height 30px; 
+        
+    }
+    .my_room{
+        color:white;
+        background-color:white;
+    }
+    body{
+        color: white;
+    
+    }
+    h1{
+        text-align: center;
+    }
+    div{
+        height: 100px;
+        width: 100px;
+        border: 1px solid black;
+        background-color: yellow;
+        display: inline-block;
+
+    }
+    #BOX1{
+        position: relative;
+        left: 1030px;
+        top:160px;
+        background-size: cover;
+        background-image: url(img2000.jpg);
+    }
+    .my_id{
+        text-aling: center;
+        button{
+            color: white;
+            background-color: blue;
+        }
+    }
+#BOX2{
+    position: relative;
+    left:700px;
+    down: 50px;
+    background-size: cover;
+    background-image: url(img123.jpeg)
+
+}
+.contenar{
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    background-color: blue;
+    display: inline-block;
+}
+#BOX3{
+    position: relative;
+    left: 560px;
+    top: 1220px;
+    background-size: cover;
+    background-image: url(img123456.jpeg);
+}
+#BOX4{
+    position: relative;
+    left: 450px;
+    top:1040px;
+    background-size: cover ;
+    background-image: url(img987654.jpeg);
+}
+    
+    
+    
+    
+    
+
+
+
+
+
+
+
+
+
+
+

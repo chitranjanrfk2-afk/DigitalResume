@@ -1,0 +1,44 @@
+body{
+    font-size: 16px;
+    background-color:rgb(158, 122, 64);
+    h2{
+        text-align: center;
+        border-bottom: 2px solid green;
+    }
+}
+form{
+    width: 300px;
+    background: antiquewhite;
+    padding-top: 14px;
+    padding-left: 17px;
+    padding-right: 17px;
+    padding-bottom: 20px;
+    margin: 50px auto 0;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+input,select{
+    border: 1px solid green;
+    border-radius: 4px;
+    padding: 8px;
+
+    width: 100%;
+    box-sizing: border-box;
+}
+label{
+    padding-bottom: 10px;
+}
+.form-inline{
+    border: 1px solid green;
+    border-radius: 2px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+.form-inline label,.form-inline input{
+    display: inline-block;
+    width: auto;
+    padding-right: 15px;
+}

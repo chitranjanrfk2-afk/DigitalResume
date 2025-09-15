@@ -1,0 +1,26 @@
+.container {
+
+    background-color:#e5e5fd;
+    min-height: 100vh;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    border:10px solid #1d1e4c;
+}
+.content{
+    max-width: 900px;
+    margin:0 auto;
+}
+.image_container{
+    height: 300px;
+    width: 300px;
+
+
+}
+.top_section{
+     display: flex right;
+     justify-content: space-between;
+
+     }
